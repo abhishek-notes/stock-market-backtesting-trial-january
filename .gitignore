@@ -1,0 +1,19 @@
+.DS_Store
+*.log
+*.crx
+**/Cache/**
+**/CachedData/**
+**/Code\ Storage/**
+**/Local\ Storage/**
+**/IndexedDB/**
+**/Service\ Worker/**
+**/Session\ Storage/**
+**/GPUCache/**
+**/blob_storage/**
+**/Crashpad/**
+**/logs/**
+**/bin/**
+data/
+raw_data/
+**/__pycache__/**
+*.parquet
